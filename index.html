@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Space Dodge - Joc cu Animații</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-main">
+        <h1 class="glitch" data-text="Space Dodge">Space Dodge</h1>
+        <p class="subtitle">⬆ Folosește SĂGEȚILE sau MOUSE pentru a naviga! ⬇</p>
+        <p class="instructions">Evitează obstacolele roșii și colectează stelele aurii pentru puncte bonus!</p>
+    </header>
+
+    <main id="game-container" class="game-wrapper">
+        <canvas id="gameCanvas" class="canvas-game"></canvas>
+        <div id="ui-overlay" class="ui-panel">
+            <div class="score-box">
+                <span class="score-label">SCOR:</span>
+                <span id="scoreVal" class="score-value">0</span>
+            </div>
+            <button id="startBtn" onclick="startGame()" class="btn-start">▶ Start Joc</button>
+            <p class="game-tip">💡 Obține 5 puncte bonus pentru fiecare stea!</p>
+        </div>
+    </main>
+
+    <footer class="footer-info">
+        <p>🎮 Joc interactiv cu HTML5 Canvas, CSS3 Animations și JavaScript OOP</p>
+        <p>Autor: Evaluare Nr. 2 - Tematica Animații Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
